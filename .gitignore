@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.apk
+生成结果/
+输入图片/
+data/*.xlsx
+!data/物料档案.json
+!data/档案别名.json
+!data/供应商配置.json
+!data/示例物料行.json
+.DS_Store
+Thumbs.db

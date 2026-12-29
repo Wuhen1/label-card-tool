@@ -1,0 +1,41 @@
+{
+  "说明": "供应商版式模板。keywords 是识别关键词（认单据抬头用）；rotation 填 自动/0/90/180/270；layout 可留空（程序自动找表头），也可写死列位置 {cols:{name:[x0,x1],...}}。",
+  "suppliers": [
+    {
+      "id": "SUP001",
+      "code": "TRADE",
+      "name": "示例食品贸易有限公司",
+      "short": "示例贸易",
+      "keywords": ["示例贸易", "食品贸易", "S-2026"],
+      "doc_type": "送货单",
+      "rotation": "自动",
+      "note": "入库",
+      "enabled": true,
+      "layout": {}
+    },
+    {
+      "id": "SUP002",
+      "code": "PACK",
+      "name": "示例包装材料厂",
+      "short": "示例包装",
+      "keywords": ["包装材料", "示例包装", "PK-2026"],
+      "doc_type": "送货单",
+      "rotation": "自动",
+      "note": "入库",
+      "enabled": true,
+      "layout": {}
+    },
+    {
+      "id": "SUP003",
+      "code": "OIL",
+      "name": "示例油脂批发部",
+      "short": "示例油脂",
+      "keywords": ["油脂批发", "示例油脂"],
+      "doc_type": "收据",
+      "rotation": "自动",
+      "note": "入库",
+      "enabled": true,
+      "layout": {}
+    }
+  ]
+}

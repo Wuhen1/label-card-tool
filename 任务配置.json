@@ -1,0 +1,5 @@
+{
+  "preview_with_wps": false,
+  "wps_exe": "",
+  "_说明": "preview_with_wps=true 表示出卡后自动用本机 WPS 表格打开成品预览；wps_exe 留空则自动查找。无 WPS 时保持 false。"
+}
